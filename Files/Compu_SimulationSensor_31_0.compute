@@ -147,7 +147,7 @@ struct HitRecord {
 };
 
 // 31_0: 3D GameObjects in the main view by the camera depth buffer (material 20). Main view only.
-#include "Assets/SimulationSensor_AddOn_1_0/SimulationSensor_DepthMix_1_0.hlsl"
+#include "Assets/Files/SimulationSensor_AddOn_1_0/SimulationSensor_DepthMix_1_0.hlsl"
 
 RWTexture2D<float4> Result;
 RWTexture2D<float4> AccumulationBuffer;
